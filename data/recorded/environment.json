@@ -1,0 +1,23 @@
+{
+  "cpu": "Apple M4",
+  "macos": "15.5",
+  "python": "3.14.3",
+  "numpy": "2.4.0",
+  "scipy": "1.16.3",
+  "arch": "arm64",
+  "threads": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1"
+  },
+  "sparse_direct": "SciPy splu (SuperLU)",
+  "eps": 0.0001,
+  "coarse_Newton": 2,
+  "eta": 0.1,
+  "armijo_sigma": 0.0001,
+  "backtrack": 0.5,
+  "max_outer": 100,
+  "max_inner": 600
+}

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+new_figures/
+*.log
+final_artwork_cache/
+final_artwork_preview/
+results/
