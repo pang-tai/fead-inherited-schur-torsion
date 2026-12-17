@@ -1,0 +1,25 @@
+rule,group,certified,cases,min_round,max_round,min_pcg,max_pcg
+global,Wide,2,4,0,1,0,5
+global,Near tie,0,8,0,1,0,6
+global,Equal,0,4,0,1,0,6
+global,All,,,,,0,6
+0.01,Wide,4,4,1,2,9,11
+0.01,Near tie,2,8,1,1,6,10
+0.01,Equal,0,4,1,1,6,10
+0.01,All,,,,,6,11
+0.001,Wide,4,4,2,2,11,20
+0.001,Near tie,8,8,2,2,12,22
+0.001,Equal,0,4,2,2,12,22
+0.001,All,,,,,11,22
+1e-06,Wide,4,4,4,5,29,42
+1e-06,Near tie,8,8,4,4,24,44
+1e-06,Equal,0,4,4,4,24,44
+1e-06,All,,,,,24,44
+1e-08,Wide,4,4,6,6,35,64
+1e-08,Near tie,8,8,5,6,36,54
+1e-08,Equal,0,4,5,6,36,54
+1e-08,All,,,,,35,64
+local,Wide,4,4,0,2,0,11
+local,Near tie,8,8,1,2,10,22
+local,Equal,0,4,2,3,18,22
+local,All,,,,,0,22

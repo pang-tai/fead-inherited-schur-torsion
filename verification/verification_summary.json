@@ -1,0 +1,18 @@
+[
+  {
+    "case": "Twin",
+    "dofs": 19549,
+    "passes": 5,
+    "states": 32,
+    "maximum_terminal_certificate": 8.035555431127121e-05,
+    "minimum_state_enclosure_margin": 3.332500717891454e-08
+  },
+  {
+    "case": "Single",
+    "dofs": 9025,
+    "passes": 5,
+    "states": 38,
+    "maximum_terminal_certificate": 7.716700291074519e-05,
+    "minimum_state_enclosure_margin": 1.0202348566662876e-07
+  }
+]

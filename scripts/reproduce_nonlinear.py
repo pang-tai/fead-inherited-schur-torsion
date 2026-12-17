@@ -85,13 +85,14 @@ def main():
     (D/'environment.json').write_text(json.dumps(env,indent=2))
     arms=['Schur','Chord','Block','NewtonCurrent','SchurOld']
     cases=[('Twin',192,1),('Twin',192,4),('Twin',384,1),('Twin',384,4),('Single',32,1),('Single',32,4),('Single',64,1),('Single',64,4)]
-    if '--smoke' in sys.argv: cases=[cases[0]]; reps=1; stem='smoke'
+    if '--smoke-rect' in sys.argv: cases=[cases[4]]; reps=1; stem='smoke_rect'
+    elif '--smoke' in sys.argv: cases=[cases[0]]; reps=1; stem='smoke'
     else: reps=5; stem='paired'
     rows=[]; samples=defaultdict(list)
     with (D/f'{stem}.jsonl').open('x') as h:
         for idx,(kind,n,d) in enumerate(cases):
             if kind=='Single': assert (SRC/f'rect_{n}_{d}.npz').is_file()
-            F,P,band,ref,rad=(load if kind=='Twin' else rect)(n,d)
+            F,P,band,ref,rad=(load if kind=='Twin' else load_rect)(n,d)
             for j in range(reps):
                 rot=(idx+j)%len(arms)
                 for i,m in enumerate(arms[rot:]+arms[:rot]):
