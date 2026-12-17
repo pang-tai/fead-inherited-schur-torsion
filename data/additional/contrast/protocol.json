@@ -1,0 +1,46 @@
+{
+  "contrasts": [
+    5,
+    15,
+    50
+  ],
+  "tolerances": [
+    0.001,
+    0.0001
+  ],
+  "methods": [
+    "Schur",
+    "Chord",
+    "Block"
+  ],
+  "repeats": 5,
+  "ntheta": 192,
+  "DOFs": 19549,
+  "lambda_multiplier": 1,
+  "qout_frozen": true,
+  "reference_rtol": 2e-11,
+  "preconditioned_inner_tol": 0.1,
+  "coarse_Newton_steps": 2,
+  "coarse_start": "zero",
+  "armijo_sigma": 0.0001,
+  "armijo_factor": 0.5,
+  "max_outer": 100,
+  "max_pcg": 600,
+  "assembly_quadrature": "8 x 8 Gauss-Duffy",
+  "cpu": "Apple M4",
+  "macos": "15.5",
+  "python": "3.14.3",
+  "numpy": "2.4.0",
+  "scipy": "1.16.3",
+  "arch": "arm64",
+  "backend": "SciPy splu (SuperLU)",
+  "threads": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1"
+  },
+  "source_sha256": "db9b5aac07742835c62482b8cc6dbc2cfb72b149b2ed961382bc8e40c68e4ba5",
+  "note": "Cyclic method order. Phase geometry, outward compliance, observation mask and nominal cubic coefficient unchanged. Reference solves and offline checks untimed."
+}

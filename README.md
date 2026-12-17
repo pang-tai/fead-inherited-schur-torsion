@@ -6,6 +6,7 @@ Code and numerical data for *An inherited Schur solver with certified local stre
 - `data/inputs/`: fixed meshes, case definitions and parameters.
 - `data/recorded/`: reference outputs, stopping records and timing logs.
 - `scripts/`: benchmark runners, exact reference-element verification and plotting.
+- [Additional experiments for Tables 3–4](README_ADDITIONAL_EXPERIMENTS.md): phase timing and the contrast–tolerance sweep.
 - [Final manuscript artwork instructions](README_FINAL_ARTWORK.md).
 
 The numerical run records are under `data/recorded`, with frozen inputs and independent
@@ -42,7 +43,9 @@ against fixed discrete references, not physical measurements or continuum truth.
 ## Evidence map
 - Table 1 and Eq. (12): `data/inputs/twin_summary.csv` and `nonlinear_certificate_factors.csv`.
 - Table 2 and timing percentages: `paired.csv`, `paired_summary.csv`, `paired_savings.csv` and `phases.csv`.
-- Tables 3 and 4: `elastic_mesh_differences.csv` and `elastic_stopping.csv`.
+- Table 3: [phase timings](data/additional/phases/phase_summary.csv) and [paired phase records](data/additional/phases/phase_selected_runs.csv).
+- Table 4: [contrast–tolerance summaries](data/additional/contrast/summary.csv) and [run histories](data/additional/contrast/runs.jsonl).
+- Tables 5 and 6: `elastic_mesh_differences.csv` and `elastic_stopping.csv` (Tables 3 and 4 in the pre-expansion manuscript).
 - Table S1: `elastic_timings_raw.csv` and `elastic_timing_summary.csv`.
 - Figs. 1–3: geometry/stress inputs, `paired.jsonl` and `elastic_history.json`, read by `make_figures.py`.
 - Appendix A.5: `scripts/verify_reference_element.py`, checking rational principal minors and the bubble ratio.
